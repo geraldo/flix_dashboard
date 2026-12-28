@@ -1,0 +1,9 @@
+[general]
+name=Flix Environmental Sensor Dashboard
+qgisMinimumVersion=3.28
+qgisMaximumVersion=4.99
+description=Interactive Plotly.js groundwater & chemical dashboard synced with punto_investigacion selections
+version=0.1.0
+author=PSIG
+email=geraldo@servus.at
+category=Database
