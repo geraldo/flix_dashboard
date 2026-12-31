@@ -50,7 +50,8 @@ if HAS_WEBENGINE:
 
 
 class SensorDashboardDock(QDockWidget):
-    DEFAULT_URL = "http://127.0.0.1:8000/dashboard"
+    # DEFAULT_URL = "http://127.0.0.1:8000/dashboard"
+    DEFAULT_URL = "https://mapa.psig.es/flix/dashboard"
     TARGET_LAYER_NAME = "punto_investigacion"
     TARGET_FIELD_NAME = "punto_investigacion"
 
